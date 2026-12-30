@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:03,000
+He crossed the desert with one bottle of water.
+
+2
+00:00:03,200 --> 00:00:05,200
+No signal. No shade.
+
+3
+00:00:05,400 --> 00:00:09,400
+Then he saw the old well behind the broken wall.
